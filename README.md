@@ -3,7 +3,7 @@ AQI Forecasting: Predictive Insight Engine (Delhi)OverviewAn end-to-end supervis
 ├── data/
 │   └── city_day.csv                           # Raw historical daily air quality dataset
 ├── notebooks/
-│   └── AQI_Forecasting_Delhi_Complete.ipynb   # Executed Jupyter Notebook (All 11 steps + inline charts)
+│   └── AQI_Forecasting_Delhi.ipynb   # Executed Jupyter Notebook (All 11 steps + inline charts)
 ├── reports/
 │   ├── AQI_Project_Report.pdf                 # Final analytical report & theory definitions
 │   └── figures/                               # Auto-saved high-resolution visualizations
